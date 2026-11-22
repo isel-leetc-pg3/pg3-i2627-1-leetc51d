@@ -73,6 +73,7 @@ public class Library {
      */
     public Book removeBook(String isbn) {
         // ToDo
+        return null;
     }
 
     /**
@@ -92,6 +93,7 @@ public class Library {
      */
     public Book getBookByISBN(String isbn) {
         // ToDo
+        return null;
     }
 
     /**
@@ -101,6 +103,7 @@ public class Library {
      */
     public int getBookQuantity(String isbn) {
         // ToDo
+        return -1;
     }
 
     /**
@@ -110,6 +113,7 @@ public class Library {
      */
     private int getBooksQuantity(Predicate<CatalogEntry> filter) {
         // ToDo
+        return -1;
     }
 
     /**
@@ -120,6 +124,7 @@ public class Library {
      */
     public int getBooksQuantity(String title, String author) {
         // ToDo
+        return -1;
     }
 
     /**
@@ -130,6 +135,15 @@ public class Library {
      */
     public int getBooksQuantity(int year, String editor) {
         // ToDo
+        return -1;
+    }
+
+    /**
+     * Aplica um Consumer a cada entrada do catálogo da biblioteca.
+     * @param action O Consumer a aplicar a cada CatalogEntry.
+     */
+    public void forEachCatalogEntry(Consumer<CatalogEntry> action) {
+        // Grupo2: Todo by students
     }
 
     /**
@@ -139,6 +153,7 @@ public class Library {
      */
     private List<Book> listBooks(Predicate<CatalogEntry> filter) {
         // ToDo
+        return null;
     }
 
     /**
@@ -146,6 +161,7 @@ public class Library {
      */
     public List<Book> listAllBooks() {
         // ToDo
+        return null;
     }
 
     /**
@@ -155,6 +171,7 @@ public class Library {
      */
     public List<Book> listBooksByGenre(BookGenre genre) {
         // ToDo
+        return null;
     }
 
     /**
@@ -165,6 +182,7 @@ public class Library {
      */
     public List<Book> listBooksByTitleKeyword(String keyword) {
         // ToDo
+        return null;
     }
 
     /**
@@ -175,6 +193,7 @@ public class Library {
      */
     private List<Book> listBooks(Predicate<CatalogEntry> filter, Comparator<CatalogEntry> sorter) {
         // ToDo
+        return null;
     }
 
     /**
@@ -186,6 +205,7 @@ public class Library {
      */
     public List<Book> listBooksByTitleAndAuthor(String title, String author) {
         // ToDo
+        return null;
     }
 
     /**
@@ -195,6 +215,7 @@ public class Library {
      */
     public List<Book> listBooksByYear(int year) {
         // ToDo
+        return null;
     }
 
     /**
